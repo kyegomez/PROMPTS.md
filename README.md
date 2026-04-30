@@ -1,10 +1,8 @@
 # PROMPTS.md
 
-## Understanding CLAUDE.md, MEMORY.md, SKILLS.md, SOUL.md, and Related Prompting Mechanisms
+**Understanding CLAUDE.md, MEMORY.md, SKILLS.md, SOUL.md, and Related Prompting Mechanisms**
 
----
-
-As AI systems like Claude become embedded in developer workflows, a new class of "context files" has emerged — structured documents that shape how an AI agent behaves, remembers, learns, and acts. Names like `CLAUDE.md`, `MEMORY.md`, `SKILLS.md`, and `SOUL.md` are increasingly common in repos, agent frameworks, and personal AI setups.
+As agentic systems like Claude become embedded in developer workflows, a new class of "context files" has emerged — structured documents that shape how an agent behaves, remembers, learns, and acts. Names like `CLAUDE.md`, `MEMORY.md`, `SKILLS.md`, and `SOUL.md` are increasingly common in repos, agent frameworks, and personal AI setups.
 
 This guide explains what each of these files is, why they exist, how they differ from one another, and how developers and power users can use them to build more capable, consistent, and personalized AI workflows.
 
