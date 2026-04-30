@@ -407,6 +407,7 @@ The names are conventions, not standards — you can call them anything. What ma
 | Claude.ai Support | https://support.claude.ai |
 | Anthropic API Reference | https://docs.claude.ai/en/api |
 
----
 
-*Guide current as of April 2026. The AI tooling landscape evolves quickly — check the linked documentation for the latest details.*
+# License
+
+MIT 
